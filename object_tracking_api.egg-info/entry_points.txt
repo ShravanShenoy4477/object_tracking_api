@@ -1,0 +1,3 @@
+[console_scripts]
+yolo_sam_ros_node = object_tracking_api.src.yolo_sam_ros_node:main
+
